@@ -11,9 +11,14 @@
       "sha256": "47f0b81192cd09534871ac93bf5df449dad1941d5365c594e8a284fbbf19bfda"
     },
     {
+      "file": "HANDOFF.md",
+      "bytes": 16929,
+      "sha256": "9d1bea5a84f9cd41b33943409966d9fb3950d325adb2d7016ed4be1a689a3126"
+    },
+    {
       "file": "README.md",
-      "bytes": 8703,
-      "sha256": "1a7249c868328fe5f378a05e718f7ed0febcf7bb5acef049c81a94eaba4a7407"
+      "bytes": 8935,
+      "sha256": "7f1a4398e84aa5982100eebd738e140378f9349608e4b2c2cc15c92ec8d5b170"
     },
     {
       "file": "assets/experiments/highdim_gpu/vendor/gpu/README.md",
@@ -6176,6 +6181,6 @@
       "sha256": "b3f0262ed75ca80f21d93d79122d85aa419e24115d7519ae7f960f12316770fc"
     }
   ],
-  "file_count": 1235,
-  "bytes": 2100389269
+  "file_count": 1236,
+  "bytes": 2100406430
 }
