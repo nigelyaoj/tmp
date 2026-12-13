@@ -1,0 +1,214 @@
+{
+  "complete": false,
+  "aborted": true,
+  "reason": "Retained incomplete first attempt; task moved to all-function D50000 extension and corrected persistent-worker timing.",
+  "elapsed_seconds_at_stop": 3543.6775169856846,
+  "finished": [
+    {
+      "function": 24,
+      "gpu": 0,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 1075.5868184007704,
+      "started_utc": "2026-12-11T02:04:39.823109+00:00",
+      "finished_utc": "2026-12-11T02:22:35.409931+00:00",
+      "error": null
+    },
+    {
+      "function": 15,
+      "gpu": 2,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 1075.4897632822394,
+      "started_utc": "2026-12-11T02:04:40.240202+00:00",
+      "finished_utc": "2026-12-11T02:22:35.729966+00:00",
+      "error": null
+    },
+    {
+      "function": 17,
+      "gpu": 4,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 2744.59211339429,
+      "started_utc": "2026-12-11T02:04:40.969873+00:00",
+      "finished_utc": "2026-12-11T02:50:25.561985+00:00",
+      "error": null
+    },
+    {
+      "function": 18,
+      "gpu": 5,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 2755.335648879409,
+      "started_utc": "2026-12-11T02:04:41.372401+00:00",
+      "finished_utc": "2026-12-11T02:50:36.708050+00:00",
+      "error": null
+    },
+    {
+      "function": 21,
+      "gpu": 7,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 2846.5741678513587,
+      "started_utc": "2026-12-11T02:04:42.411859+00:00",
+      "finished_utc": "2026-12-11T02:52:08.986026+00:00",
+      "error": null
+    },
+    {
+      "function": 12,
+      "gpu": 1,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 3061.6636376827955,
+      "started_utc": "2026-12-11T02:04:40.000975+00:00",
+      "finished_utc": "2026-12-11T02:55:41.664612+00:00",
+      "error": null
+    },
+    {
+      "function": 7,
+      "gpu": 6,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 3073.6488377470523,
+      "started_utc": "2026-12-11T02:04:41.734638+00:00",
+      "finished_utc": "2026-12-11T02:55:55.383471+00:00",
+      "error": null
+    },
+    {
+      "function": 16,
+      "gpu": 3,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 3077.9223440419883,
+      "started_utc": "2026-12-11T02:04:40.594940+00:00",
+      "finished_utc": "2026-12-11T02:55:58.517285+00:00",
+      "error": null
+    },
+    {
+      "function": 22,
+      "gpu": 2,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 2051.264178212732,
+      "started_utc": "2026-12-11T02:22:40.893127+00:00",
+      "finished_utc": "2026-12-11T02:56:52.157306+00:00",
+      "error": null
+    },
+    {
+      "function": 19,
+      "gpu": 4,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 435.0132494457066,
+      "started_utc": "2026-12-11T02:50:58.033067+00:00",
+      "finished_utc": "2026-12-11T02:58:13.046319+00:00",
+      "error": null
+    },
+    {
+      "function": 14,
+      "gpu": 2,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 158.8326010722667,
+      "started_utc": "2026-12-11T02:56:54.730139+00:00",
+      "finished_utc": "2026-12-11T02:59:33.562743+00:00",
+      "error": null
+    },
+    {
+      "function": 6,
+      "gpu": 7,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 443.63356115296483,
+      "started_utc": "2026-12-11T02:52:11.107655+00:00",
+      "finished_utc": "2026-12-11T02:59:34.741218+00:00",
+      "error": null
+    },
+    {
+      "function": 3,
+      "gpu": 2,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 18.84775805287063,
+      "started_utc": "2026-12-11T02:59:34.723691+00:00",
+      "finished_utc": "2026-12-11T02:59:53.571451+00:00",
+      "error": null
+    },
+    {
+      "function": 4,
+      "gpu": 7,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 18.713936673477292,
+      "started_utc": "2026-12-11T02:59:35.755205+00:00",
+      "finished_utc": "2026-12-11T02:59:54.469143+00:00",
+      "error": null
+    },
+    {
+      "function": 9,
+      "gpu": 5,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 588.60642949678,
+      "started_utc": "2026-12-11T02:51:00.778936+00:00",
+      "finished_utc": "2026-12-11T03:00:49.385366+00:00",
+      "error": null
+    },
+    {
+      "function": 11,
+      "gpu": 3,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 307.88380292244256,
+      "started_utc": "2026-12-11T02:55:59.556594+00:00",
+      "finished_utc": "2026-12-11T03:01:07.440397+00:00",
+      "error": null
+    },
+    {
+      "function": 23,
+      "gpu": 0,
+      "exit_code": 0,
+      "status": "completed",
+      "worker_wall_seconds": 2312.0380274131894,
+      "started_utc": "2026-12-11T02:22:37.622747+00:00",
+      "finished_utc": "2026-12-11T03:01:09.660778+00:00",
+      "error": null
+    },
+    {
+      "function": 13,
+      "gpu": 1,
+      "exit_code": 1,
+      "status": "failed",
+      "worker_wall_seconds": 329.94121439009905,
+      "started_utc": "2026-12-11T02:55:42.809374+00:00",
+      "finished_utc": "2026-12-11T03:01:12.750594+00:00",
+      "error": null
+    }
+  ],
+  "stopped_workers": [
+    {
+      "pid": 3739938,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f10 --dimension 5000 --function 10 --repeats 20 "
+    },
+    {
+      "pid": 3740986,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f20 --dimension 5000 --function 20 --repeats 20 "
+    },
+    {
+      "pid": 3742064,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f08 --dimension 5000 --function 8 --repeats 20 "
+    },
+    {
+      "pid": 3742065,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f02 --dimension 5000 --function 2 --repeats 20 "
+    },
+    {
+      "pid": 3742194,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f05 --dimension 5000 --function 5 --repeats 20 "
+    },
+    {
+      "pid": 3746185,
+      "command": "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python -u -m gpu_incremental.run --checkpoint /home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt --assets /home/yichenli/scaling/code/metabbo_experiments_20261126 --out /home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f01 --dimension 5000 --function 1 --repeats 20 "
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "function": 19,
+  "gpu": 4,
+  "exit_code": 1,
+  "status": "failed",
+  "worker_wall_seconds": 435.0132494457066,
+  "started_utc": "2026-12-11T02:50:58.033067+00:00",
+  "finished_utc": "2026-12-11T02:58:13.046319+00:00",
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "incremental_source_matches_both_run_manifests": true,
+  "completed_dimensions": [
+    1000,
+    5000
+  ],
+  "full_budget_repeats_per_dimension": 20,
+  "all_final_coordinates_and_native_rescores_exact_vs_resident": true,
+  "original_highdim_sha256": "2a4566149d4c80c89029635524ca844643e853c0e0b9b3d72c72a94adce947af",
+  "original_fp32_run_sha256": "e4f8b373bf7bd03fef62bfe8f451c61f405520a3955945bf596f813baca782a9",
+  "original_files_unchanged": true
+}

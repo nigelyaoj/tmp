@@ -1,0 +1,10 @@
+{
+  "dimension": 10000,
+  "seed": 1010015,
+  "matrix_elements": 100000000,
+  "bitwise_equal": true,
+  "max_error": 0.0,
+  "orthogonality_probe_max_error": 1.424414253214934e-09,
+  "cpu_reference_seconds": 880.8457561079413,
+  "total_seconds": 982.754525763914
+}

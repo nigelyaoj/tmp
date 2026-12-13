@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/home/yichenli/scaling/envs/metabbo-base-20261126-py11/bin/python",
+    "-u",
+    "-m",
+    "gpu_incremental.run",
+    "--checkpoint",
+    "/home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt",
+    "--assets",
+    "/home/yichenli/scaling/code/metabbo_experiments_20261126",
+    "--out",
+    "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/problems/f15",
+    "--dimension",
+    "5000",
+    "--function",
+    "15",
+    "--repeats",
+    "20"
+  ],
+  "gpu": 2,
+  "pid": 3734200,
+  "started_utc": "2026-12-11T02:04:40.240202+00:00",
+  "cwd": "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/source"
+}

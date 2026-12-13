@@ -1,0 +1,18 @@
+{
+  "cases": 48,
+  "score_exact": 48,
+  "stable_order_exact": 48,
+  "trace_exact_fixed_batch20": 48,
+  "permutation_exact_batch20": 48,
+  "prediction_exact_batch2_vs20": 0,
+  "median_model_only_speedup": 6.671730222480632,
+  "median_score_only_speedup": 1.0441290069709686,
+  "max_model_peak_batch2_gib": 2.935616970062256,
+  "max_model_peak_batch20_gib": 3.017221450805664,
+  "trace_budgets_per_repeat": {
+    "500": 1400,
+    "1000": 2400
+  },
+  "trace_repeats": 20,
+  "scope": "Score probes and short trajectories at fixed batch 20; not a full-budget equivalence claim for changing batch 2 to 20."
+}

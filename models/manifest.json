@@ -1,0 +1,12 @@
+{
+  "file": "checkpoint_epoch_001.pt",
+  "bytes": 2048752292,
+  "sha256": "4040cad30cf3e645d17a1aa3ecd0c2757d453fb8f21677aefe833d0d0582e057",
+  "format": "causal_population_checkpoint_v1",
+  "model_state_elements_by_dtype": {
+    "torch.float32": 512088008
+  },
+  "inference_amp_dtype": "bf16",
+  "checkpoint_name": "OFM 512M E1",
+  "original_file_preserved": true
+}

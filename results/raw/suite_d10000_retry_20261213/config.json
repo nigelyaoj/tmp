@@ -1,0 +1,36 @@
+{
+  "base": "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211",
+  "functions": [
+    1,
+    15
+  ],
+  "gpus": [
+    0,
+    1
+  ],
+  "checkpoint": "/home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt",
+  "dimension": 10000,
+  "repeats": 20,
+  "budget": 1000000,
+  "started_utc": "2026-12-13T03:24:19.158334+00:00",
+  "source_sha256": {
+    "gpu_incremental_ordered/__init__.py": "f4487836cb762d0589e759208932daf02f107ee9d5dd8fcf98d63804e1fc791c",
+    "gpu_incremental_ordered/bbob_formulas.py": "32c222bb64492863300b3678d935dcba5c03b71b2e204e7d37ce84b796f1db7e",
+    "gpu_incremental_ordered/benchmark_pair.py": "3a1af5a258d06db58c51e4d01dde376d1ed399b921c157290a41d6bedd2c2aac",
+    "gpu_incremental_ordered/objective.py": "e3f4b08050eda03e2a54ace4d8522935496b9dd53dd98f92b3a72e86c846ac54",
+    "gpu_incremental_ordered/ordered_sum.py": "05dd0fa58084cd32321ef1dc5c6c4ca1399767f7bf9fbeceea1b1dfe0a274921",
+    "gpu_incremental_ordered/run.py": "6147fffa966389a99e7ede309d26ddf2b07bffcec3cddd2400c59c95a2ac410a",
+    "gpu_incremental_ordered/search.py": "5a4a75a922b747e52dc73e83f9797e3f6ec4794ffc045035823001c9a3d3a763",
+    "gpu_incremental_ordered/validate_rotations.py": "0365257be52949c9ba76b55e4e3b7aa66b33a9f826bbbc05c55125d6877b1e77",
+    "gpu_large/__init__.py": "f4487836cb762d0589e759208932daf02f107ee9d5dd8fcf98d63804e1fc791c",
+    "gpu_large/bbob_formulas.py": "b7d54ab734db68388cfa1df61db313756c143010bff46b3a0be47df2f694dd16",
+    "gpu_large/instances.py": "b1e467d8f75bf46d0e5dfd2c0af4bada9dc10da34b20a73502f77816c7a83ada",
+    "gpu_large/objective.py": "8fe232fa736dc516803e2b7de5b9acc938c07d4e9b04a936a25f43aa6195bdcf",
+    "gpu_large/ordered_sum.py": "05dd0fa58084cd32321ef1dc5c6c4ca1399767f7bf9fbeceea1b1dfe0a274921",
+    "gpu_large/random_stream.cpp": "ee54e674b6aab3186bc54968e4e2a5ca1fdf12d5ec55c4c0be55686a0bb0f111",
+    "gpu_large/rotation_mgs.py": "0502c4c9363b41bca1310756c8fe5860e0e11a63593727dc0f4c0a258df13337",
+    "gpu_large/run.py": "6fa4f3e4667503de7fd5c97fc3c662c30406a0346b26d8cc041a642a1fdbe380",
+    "gpu_large/search.py": "3e734766aff3443d5511bf430bd37a080c0c0072d61cf008e5b4e145986aa26a",
+    "gpu_large/validate.py": "0c9c19dc7d2d2bdc24cf28b5163bff3e0e79618d48d4030f076a30db3dcfc5dd"
+  }
+}

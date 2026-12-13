@@ -1,0 +1,11 @@
+{
+  "dimension": 1000,
+  "function": 18,
+  "points": 2000,
+  "native_order_exact": false,
+  "batch_order_exact": false,
+  "score_qualified": true,
+  "batch_score_qualified": true,
+  "batch_max_abs": 2.660272002685815e-11,
+  "passed": false
+}

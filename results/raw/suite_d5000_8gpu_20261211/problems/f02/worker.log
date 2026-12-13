@@ -1,0 +1,17 @@
+{"event": "loaded", "seconds": 6.200540820136666, "gpu": "NVIDIA RTX A6000", "amp": "bf16"}
+{"event": "prepared", "seconds": 51.358738938346505, "noise_bytes": 3998400000, "allocated_gib": 5.74424409866333}
+{"event": "progress", "visits": 50, "total_visits": 2500, "elapsed_seconds": 13.246285252273083}
+{"event": "progress", "visits": 100, "total_visits": 2500, "elapsed_seconds": 24.362604996189475}
+{"event": "progress", "visits": 150, "total_visits": 2500, "elapsed_seconds": 34.46235350333154}
+{"event": "progress", "visits": 200, "total_visits": 2500, "elapsed_seconds": 44.37501469254494}
+{"event": "progress", "visits": 250, "total_visits": 2500, "elapsed_seconds": 54.674073250964284}
+{"event": "progress", "visits": 300, "total_visits": 2500, "elapsed_seconds": 64.89212728850543}
+{"event": "progress", "visits": 350, "total_visits": 2500, "elapsed_seconds": 74.19774310849607}
+{"event": "progress", "visits": 400, "total_visits": 2500, "elapsed_seconds": 83.20387536846101}
+{"event": "progress", "visits": 450, "total_visits": 2500, "elapsed_seconds": 93.86683286912739}
+{"event": "progress", "visits": 500, "total_visits": 2500, "elapsed_seconds": 105.0507111735642}
+{"event": "progress", "visits": 550, "total_visits": 2500, "elapsed_seconds": 114.98948353342712}
+{"event": "progress", "visits": 600, "total_visits": 2500, "elapsed_seconds": 125.11613923124969}
+{"event": "progress", "visits": 650, "total_visits": 2500, "elapsed_seconds": 135.73663730360568}
+{"event": "progress", "visits": 700, "total_visits": 2500, "elapsed_seconds": 145.95135871879756}
+{"event": "progress", "visits": 750, "total_visits": 2500, "elapsed_seconds": 155.49483345635235}

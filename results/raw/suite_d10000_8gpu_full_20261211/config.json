@@ -1,0 +1,631 @@
+{
+  "checkpoint": "/home/yichenli/scaling/model_artifacts/v10_diverse20k_moe512m_hybrid_opt_lr2e4_20261105/checkpoint_epoch_001.pt",
+  "dimension": 10000,
+  "budget_per_repeat": 1000000,
+  "repeats": 20,
+  "instance": 1,
+  "functions": [
+    24,
+    12,
+    15,
+    16,
+    17,
+    18,
+    7,
+    21,
+    23,
+    22,
+    19,
+    9,
+    6,
+    13,
+    10,
+    11,
+    14,
+    20,
+    3,
+    4,
+    8,
+    2,
+    5,
+    1
+  ],
+  "shards": {
+    "0": [
+      24,
+      23,
+      14
+    ],
+    "1": [
+      12,
+      22,
+      20
+    ],
+    "2": [
+      15,
+      19,
+      3
+    ],
+    "3": [
+      16,
+      9,
+      4
+    ],
+    "4": [
+      17,
+      6,
+      8
+    ],
+    "5": [
+      18,
+      13,
+      2
+    ],
+    "6": [
+      7,
+      10,
+      5
+    ],
+    "7": [
+      21,
+      11,
+      1
+    ]
+  },
+  "persistent_model": true,
+  "source_sha256": {
+    "gpu_incremental_ordered/__init__.py": "f4487836cb762d0589e759208932daf02f107ee9d5dd8fcf98d63804e1fc791c",
+    "gpu_incremental_ordered/bbob_formulas.py": "32c222bb64492863300b3678d935dcba5c03b71b2e204e7d37ce84b796f1db7e",
+    "gpu_incremental_ordered/benchmark_pair.py": "3a1af5a258d06db58c51e4d01dde376d1ed399b921c157290a41d6bedd2c2aac",
+    "gpu_incremental_ordered/objective.py": "e3f4b08050eda03e2a54ace4d8522935496b9dd53dd98f92b3a72e86c846ac54",
+    "gpu_incremental_ordered/ordered_sum.py": "05dd0fa58084cd32321ef1dc5c6c4ca1399767f7bf9fbeceea1b1dfe0a274921",
+    "gpu_incremental_ordered/run.py": "6147fffa966389a99e7ede309d26ddf2b07bffcec3cddd2400c59c95a2ac410a",
+    "gpu_incremental_ordered/search.py": "5a4a75a922b747e52dc73e83f9797e3f6ec4794ffc045035823001c9a3d3a763",
+    "gpu_incremental_ordered/validate_rotations.py": "0365257be52949c9ba76b55e4e3b7aa66b33a9f826bbbc05c55125d6877b1e77",
+    "gpu_large/__init__.py": "f4487836cb762d0589e759208932daf02f107ee9d5dd8fcf98d63804e1fc791c",
+    "gpu_large/bbob_formulas.py": "b7d54ab734db68388cfa1df61db313756c143010bff46b3a0be47df2f694dd16",
+    "gpu_large/instances.py": "fa308b08cdf6d7b9d8e777fbc17d3bb79cd54cda0ff24fc2c71441b471858e3d",
+    "gpu_large/objective.py": "8fe232fa736dc516803e2b7de5b9acc938c07d4e9b04a936a25f43aa6195bdcf",
+    "gpu_large/ordered_sum.py": "05dd0fa58084cd32321ef1dc5c6c4ca1399767f7bf9fbeceea1b1dfe0a274921",
+    "gpu_large/random_stream.cpp": "f1b659f438cf575fd2a52595693aa4f734f5e5d9a5dad8a6bcf48db1f13c53fb",
+    "gpu_large/rotation_mgs.py": "0502c4c9363b41bca1310756c8fe5860e0e11a63593727dc0f4c0a258df13337",
+    "gpu_large/run.py": "6fa4f3e4667503de7fd5c97fc3c662c30406a0346b26d8cc041a642a1fdbe380",
+    "gpu_large/search.py": "f79ec1a36874b22155ee9c2ae85b5ffe1fbf3c89696535582a29172281a2387a",
+    "gpu_large/validate.py": "0c9c19dc7d2d2bdc24cf28b5163bff3e0e79618d48d4030f076a30db3dcfc5dd"
+  },
+  "qualification": {
+    "gaussian_stream_bitwise_exact": true,
+    "checks": [
+      {
+        "function": 1,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.5943434391835097e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.7064334899187088,
+        "passed": true
+      },
+      {
+        "function": 2,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 8.256856633618793e-06,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.18598817847669125,
+        "passed": true
+      },
+      {
+        "function": 3,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.3405196848121772e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.0619379989802837,
+        "passed": true
+      },
+      {
+        "function": 4,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.078173898947349e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.0653065200895071,
+        "passed": true
+      },
+      {
+        "function": 5,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 0.00014209774697453373,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.0274970643222332,
+        "passed": true
+      },
+      {
+        "function": 6,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 5.1106405673077983e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.8377230931073427,
+        "passed": true
+      },
+      {
+        "function": 7,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.0292524293390116e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6924442779272795,
+        "passed": true
+      },
+      {
+        "function": 8,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.69380936153099e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.03892356716096401,
+        "passed": true
+      },
+      {
+        "function": 9,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.7005702698595964e-05,
+        "xopt_max_error": 9.992007221626409e-16,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.27395217306911945,
+        "passed": true
+      },
+      {
+        "function": 10,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 9.448441356245877e-06,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.18455035611987114,
+        "passed": true
+      },
+      {
+        "function": 11,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 5.1920890744985256e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.16400358825922012,
+        "passed": true
+      },
+      {
+        "function": 12,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 3.890535772882603e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.19847476482391357,
+        "passed": true
+      },
+      {
+        "function": 13,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.1918186035664784e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.3483590055257082,
+        "passed": true
+      },
+      {
+        "function": 14,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 9.289920623489869e-06,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.22661140002310276,
+        "passed": true
+      },
+      {
+        "function": 15,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 2.009863261604644e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.34522358141839504,
+        "passed": true
+      },
+      {
+        "function": 16,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 0.0015984038528596028,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.4017554745078087,
+        "passed": true
+      },
+      {
+        "function": 17,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 5.066855299580767e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.33326235599815845,
+        "passed": true
+      },
+      {
+        "function": 18,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 6.364409339697742e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.3331383317708969,
+        "passed": true
+      },
+      {
+        "function": 19,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 0.011678614254586855,
+        "xopt_max_error": 2.220446049250313e-16,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.159951912239194,
+        "passed": true
+      },
+      {
+        "function": 20,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.0501614925752084e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.04955115541815758,
+        "passed": true
+      },
+      {
+        "function": 21,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.137075055951928e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.3885714877396822,
+        "passed": true
+      },
+      {
+        "function": 22,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 1.2997349610499004e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.2844994179904461,
+        "passed": true
+      },
+      {
+        "function": 23,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 0.0029835846713096676,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.5849911198019981,
+        "passed": true
+      },
+      {
+        "function": 24,
+        "dimension": 500,
+        "points": 128,
+        "max_error_over_tolerance": 3.594879828399832e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.5091737434267998,
+        "passed": true
+      },
+      {
+        "function": 1,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 2.5844101244113162e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.048545828089118004,
+        "passed": true
+      },
+      {
+        "function": 2,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 9.358629017417094e-06,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.04948825389146805,
+        "passed": true
+      },
+      {
+        "function": 3,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.9090473776161466e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.12477198429405689,
+        "passed": true
+      },
+      {
+        "function": 4,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.7612738212509425e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.06357409618794918,
+        "passed": true
+      },
+      {
+        "function": 5,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.0002664163556877213,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.029670968651771545,
+        "passed": true
+      },
+      {
+        "function": 6,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 7.861364930520189e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.8900365568697453,
+        "passed": true
+      },
+      {
+        "function": 7,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.5083538573975113e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.8375058248639107,
+        "passed": true
+      },
+      {
+        "function": 8,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 2.0032651121987447e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.01678427681326866,
+        "passed": true
+      },
+      {
+        "function": 9,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 2.7457258585159593e-05,
+        "xopt_max_error": 1.1102230246251565e-15,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.3891675602644682,
+        "passed": true
+      },
+      {
+        "function": 10,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.0245363994670543e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6000597476959229,
+        "passed": true
+      },
+      {
+        "function": 11,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.00010313246997612688,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6782822124660015,
+        "passed": true
+      },
+      {
+        "function": 12,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 3.586060881082982e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6400835774838924,
+        "passed": true
+      },
+      {
+        "function": 13,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.3876394728298218e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.2837845664471388,
+        "passed": true
+      },
+      {
+        "function": 14,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.0405447280223365e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6129750162363052,
+        "passed": true
+      },
+      {
+        "function": 15,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 2.672978238100449e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.3982171434909105,
+        "passed": true
+      },
+      {
+        "function": 16,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.0019177336312210817,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.3559447135776281,
+        "passed": true
+      },
+      {
+        "function": 17,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 4.2549152185625154e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.3262920826673508,
+        "passed": true
+      },
+      {
+        "function": 18,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 5.719141474992971e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.4160055108368397,
+        "passed": true
+      },
+      {
+        "function": 19,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.008085848260346525,
+        "xopt_max_error": 2.220446049250313e-16,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.9637814220041037,
+        "passed": true
+      },
+      {
+        "function": 20,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.0011368683772138338,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.04005654342472553,
+        "passed": true
+      },
+      {
+        "function": 21,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 1.4616153944886558e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.7537988908588886,
+        "passed": true
+      },
+      {
+        "function": 22,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 2.5974297338790643e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 0.6903087384998798,
+        "passed": true
+      },
+      {
+        "function": 23,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 0.0034784568468294095,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.1787062119692564,
+        "passed": true
+      },
+      {
+        "function": 24,
+        "dimension": 1000,
+        "points": 128,
+        "max_error_over_tolerance": 9.683946930822947e-05,
+        "xopt_max_error": 0.0,
+        "fopt_equal": true,
+        "identical_points_exact": true,
+        "seconds": 1.0292724631726742,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "started_utc": "2026-12-11T03:35:24.210903+00:00"
+}

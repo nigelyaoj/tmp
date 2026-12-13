@@ -1,0 +1,13 @@
+{"event": "loaded", "seconds": 3.6284244153648615, "gpu": "NVIDIA RTX A6000", "amp": "bf16"}
+{"event": "prepared", "seconds": 1.875042799860239, "noise_bytes": 798400000, "allocated_gib": 2.690558910369873}
+{"event": "progress", "visits": 50, "total_visits": 500, "elapsed_seconds": 5.6676326263695955}
+{"event": "progress", "visits": 100, "total_visits": 500, "elapsed_seconds": 9.935191413387656}
+{"event": "progress", "visits": 150, "total_visits": 500, "elapsed_seconds": 14.198665058240294}
+{"event": "progress", "visits": 200, "total_visits": 500, "elapsed_seconds": 18.427571119740605}
+{"event": "progress", "visits": 250, "total_visits": 500, "elapsed_seconds": 22.661024697124958}
+{"event": "progress", "visits": 300, "total_visits": 500, "elapsed_seconds": 26.865491515025496}
+{"event": "progress", "visits": 350, "total_visits": 500, "elapsed_seconds": 31.180454382672906}
+{"event": "progress", "visits": 400, "total_visits": 500, "elapsed_seconds": 35.81379371508956}
+{"event": "progress", "visits": 450, "total_visits": 500, "elapsed_seconds": 40.474672354757786}
+{"event": "progress", "visits": 500, "total_visits": 500, "elapsed_seconds": 44.65537710301578}
+{"dimension": 1000, "function": 10, "repeats": 20, "budget_per_repeat": 100000, "load_seconds": 3.6284244153648615, "setup_seconds": 1.875042799860239, "search_seconds": 44.65923689119518, "end_to_end_seconds": 46.53427969105542, "diagnostic_seconds": 0.04212458245456219, "stage_seconds": {"objective": 9.950495073318482, "proposal": 34.3380153503418}, "peak_allocated_gib": 3.88523530960083, "peak_reserved_gib": 4.11328125, "objective_qualification": {"reference_backend": "bbob_qualified_fp64_cuda", "points": 100, "max_error": 1.1920928955078125e-06, "max_error_over_tolerance": 1.0230267771756305e-05, "absolute_tolerance": 1e-10, "relative_regret_tolerance": 1e-10}, "final_cpu_check_max_error": 6.984919309616089e-09, "mean_regret": 3253968.112861892, "mean_cpu_regret": 3253968.1128618927}

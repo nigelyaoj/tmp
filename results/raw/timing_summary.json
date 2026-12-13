@@ -1,0 +1,50 @@
+[
+  {
+    "dimension": 500,
+    "function": 10,
+    "instance": 1,
+    "measured_repeats": 20,
+    "target_repeats": 20,
+    "batch_size": 2,
+    "evaluations_per_repeat": 50000,
+    "measured_seconds": 184.16923272050917,
+    "twenty_repeat_seconds": 184.16923272050917,
+    "three_problem_estimate_seconds": 552.5076981615275,
+    "model_load_seconds": 4.303592542186379,
+    "mean_best_raw": 1644231.8929232894,
+    "mean_regret": 1644286.8329232894,
+    "std_regret": 116414.86431760626
+  },
+  {
+    "dimension": 1000,
+    "function": 10,
+    "instance": 1,
+    "measured_repeats": 20,
+    "target_repeats": 20,
+    "batch_size": 2,
+    "evaluations_per_repeat": 100000,
+    "measured_seconds": 490.38913579285145,
+    "twenty_repeat_seconds": 490.38913579285145,
+    "three_problem_estimate_seconds": 1471.1674073785543,
+    "model_load_seconds": 3.8599007185548544,
+    "mean_best_raw": 3362528.758384694,
+    "mean_regret": 3362583.698384694,
+    "std_regret": 204105.9062054142
+  },
+  {
+    "dimension": 5000,
+    "function": 10,
+    "instance": 1,
+    "measured_repeats": 2,
+    "target_repeats": 20,
+    "batch_size": 2,
+    "evaluations_per_repeat": 500000,
+    "measured_seconds": 825.2465093377978,
+    "twenty_repeat_seconds": 8252.465093377978,
+    "three_problem_estimate_seconds": 24757.395280133933,
+    "model_load_seconds": 4.974423114210367,
+    "mean_best_raw": 17459702.53384611,
+    "mean_regret": 17459757.47384611,
+    "std_regret": 268012.27182390355
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "hardware": "bmi5: one NVIDIA RTX A6000 48GB per dimension",
+  "policy": "BF16 512M checkpoint_epoch_001.pt",
+  "timing_scope": "Setup + full optimization; excludes checkpoint load and final native-reference diagnostic",
+  "scope": "One F10 instance per dimension; three-problem times are cost projections, not three measured functions",
+  "rows": [
+    {
+      "dimension": 1000,
+      "function": 10,
+      "instance": 1,
+      "repeats": 20,
+      "budget_per_repeat": 100000,
+      "baseline_measured_repeats": 20,
+      "baseline_20_seconds": 490.38913579285145,
+      "baseline_20_is_extrapolated": false,
+      "gpu_20_seconds": 46.53427969105542,
+      "speedup": 10.538234158744517,
+      "baseline_three_problems_seconds": 1471.1674073785543,
+      "gpu_three_problems_seconds": 139.60283907316625,
+      "setup_seconds": 1.875042799860239,
+      "search_seconds": 44.65923689119518,
+      "model_load_seconds": 3.6284244153648615,
+      "gpu_objective_stage_seconds": 9.950495073318482,
+      "gpu_proposal_stage_seconds": 34.3380153503418,
+      "torch_peak_allocated_gib": 3.88523530960083,
+      "sampled_device_peak_mib": 4541.0,
+      "sampled_device_memory_percent": 9.240944240944241,
+      "sampled_search_gpu_utilization_mean": 79.8,
+      "final_native_check_max_error": 6.984919309616089e-09,
+      "mean_regret": 3253968.112861892,
+      "initial_populations_match": true
+    },
+    {
+      "dimension": 5000,
+      "function": 10,
+      "instance": 1,
+      "repeats": 20,
+      "budget_per_repeat": 500000,
+      "baseline_measured_repeats": 2,
+      "baseline_20_seconds": 8252.465093377978,
+      "baseline_20_is_extrapolated": true,
+      "gpu_20_seconds": 1176.4561265073717,
+      "speedup": 7.014681557125002,
+      "baseline_three_problems_seconds": 24757.395280133933,
+      "gpu_three_problems_seconds": 3529.368379522115,
+      "setup_seconds": 9.081635784357786,
+      "search_seconds": 1167.3744907230139,
+      "model_load_seconds": 4.505031494423747,
+      "gpu_objective_stage_seconds": 993.3110219573974,
+      "gpu_proposal_stage_seconds": 172.23562069320678,
+      "torch_peak_allocated_gib": 7.666286468505859,
+      "sampled_device_peak_mib": 8397.0,
+      "sampled_device_memory_percent": 17.087912087912088,
+      "sampled_search_gpu_utilization_mean": 96.22413793103448,
+      "final_native_check_max_error": 8.940696716308594e-08,
+      "mean_regret": 17378769.369811032,
+      "initial_populations_match": true
+    }
+  ],
+  "validation": {
+    "scorer_cases": 48,
+    "points_per_case": 2000,
+    "worst_normalized_error": 0.6480149750122536,
+    "ranking_cases": 48,
+    "ranking_all_exact": true,
+    "state_machine_checks": 56,
+    "same_batch_proposal": {
+      "exact": true,
+      "max_abs": 0.0,
+      "changed": 0,
+      "coordinates": 200000
+    },
+    "d1000_all20_native_rescores_exact": true
+  },
+  "d1000_ablation": {
+    "original_batch2_seconds": 490.38913579285145,
+    "original_batch20_seconds": 266.5227391216904,
+    "resident_batch20_seconds": 46.53427969105542
+  },
+  "caveats": [
+    "5000D baseline extrapolates two measured repeats to twenty; new GPU runs measure all twenty.",
+    "Different BF16 model batch sizes can change optimization trajectories.",
+    "Population/scoring/selection/noise stay on GPU; original MoE still synchronizes small routing counts.",
+    "The final source additionally pads adjacent-coordinate reductions for F8/9/17/18/19; timed F10 code is unchanged."
+  ]
+}

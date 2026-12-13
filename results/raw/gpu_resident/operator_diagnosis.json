@@ -1,0 +1,196 @@
+{
+  "config": {
+    "architecture": "generation_causal_axial_v1",
+    "model_dim": 100,
+    "population_size": 100,
+    "d_model": 768,
+    "n_heads": 12,
+    "n_layers": 12,
+    "ff_multiplier": 2,
+    "dropout": 0.05,
+    "layer_scale_init": 0.1,
+    "rope_base": 10000.0,
+    "fitness_clip": 8.0,
+    "relative_scale_floor": 0.002,
+    "relative_input_clip": 32.0,
+    "log_var_min": -18.0,
+    "log_var_max": 4.0,
+    "log_var_init": 0.0,
+    "zero_init_mean": true,
+    "rank_encoding": "none",
+    "moe_num_experts": 16,
+    "moe_top_k": 4,
+    "moe_balance_coefficient": 0.003,
+    "moe_z_coefficient": 0.001,
+    "temporal_sdpa_fp32": true,
+    "moe_packed_dispatch": true
+  },
+  "tests": [
+    {
+      "bf16_reduced_precision_reduction": true,
+      "comparisons": {
+        "population_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "population_attention": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.q": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.k": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.v": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.out": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "ffn_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "ffn": {
+          "changed": 881687,
+          "count": 1536000,
+          "max_abs": 0.033203125,
+          "rms": 0.0017768284233732382
+        },
+        "router_logits": {
+          "changed": 18357,
+          "count": 32000,
+          "max_abs": 1.430511474609375e-06,
+          "rms": 2.475711968000089e-07
+        },
+        "router_selected": {
+          "changed": 0,
+          "count": 8000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "children": {
+          "changed": 110171,
+          "count": 200000,
+          "max_abs": 4.970171749591827,
+          "rms": 0.04851329983158598
+        }
+      }
+    },
+    {
+      "bf16_reduced_precision_reduction": false,
+      "comparisons": {
+        "population_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "population_attention": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.q": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.k": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.v": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "temporal_attention.out": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "ffn_norm": {
+          "changed": 0,
+          "count": 1536000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "ffn": {
+          "changed": 881687,
+          "count": 1536000,
+          "max_abs": 0.033203125,
+          "rms": 0.0017768284233732382
+        },
+        "router_logits": {
+          "changed": 18357,
+          "count": 32000,
+          "max_abs": 1.430511474609375e-06,
+          "rms": 2.475711968000089e-07
+        },
+        "router_selected": {
+          "changed": 0,
+          "count": 8000,
+          "max_abs": 0.0,
+          "rms": 0.0
+        },
+        "children": {
+          "changed": 110171,
+          "count": 200000,
+          "max_abs": 4.970171749591827,
+          "rms": 0.04851329983158598
+        }
+      }
+    }
+  ]
+}

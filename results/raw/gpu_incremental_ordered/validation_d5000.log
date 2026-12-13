@@ -1,0 +1,52 @@
+/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/tmpa4r_oai9/main.c:265:1: fatal error: error writing to /tmp/cc3izCRp.s: No space left on device
+  265 | }
+      | ^
+compilation terminated.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/validate_rotations.py", line 113, in <module>
+    main()
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/validate_rotations.py", line 61, in main
+    objective = build_objective(args.assets, function, dimension, device)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/objective.py", line 122, in build_objective
+    gpu = scorer(torch.as_tensor(points,device=device)).cpu().numpy()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/bbob_formulas.py", line 33, in __call__
+    return self.evaluate(points, first_rotated)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/bbob_formulas.py", line 253, in score
+    y = value(tile, rotated) + optimum
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/bbob_formulas.py", line 198, in value
+    return _rastrigin(_asymmetric(_oscillate(rotate_first(delta, r1)), .2, power) @ composed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/bbob_formulas.py", line 88, in _rastrigin
+    return 10. * (z.shape[1] - sum_rows_in_order(torch.cos(2 * math.pi * z))) + z.square().sum(1)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/gpu_incremental_ordered/ordered_sum.py", line 27, in sum_rows_in_order
+    _ordered_sum[(triton.cdiv(rows, 32),)](transposed, output, rows, columns, 32,
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/runtime/jit.py", line 330, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/runtime/jit.py", line 653, in run
+    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,
+    ^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/compiler/compiler.py", line 395, in __getattribute__
+    self._init_handles()
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/compiler/compiler.py", line 384, in _init_handles
+    self.run = driver.active.launcher_cls(self.src, self.metadata)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 440, in __init__
+    mod = compile_module_from_src(src, "__triton_launcher")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 57, in compile_module_from_src
+    so = _build(name, src_path, tmpdir, library_dirs(), include_dir, libraries)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/runtime/build.py", line 50, in _build
+    ret = subprocess.check_call(cc_cmd)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/subprocess.py", line 413, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/usr/bin/gcc', '/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/tmpa4r_oai9/main.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/tmpa4r_oai9/__triton_launcher.cpython-311-x86_64-linux-gnu.so', '-lcuda', '-L/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/lib/python3.11/site-packages/triton/backends/nvidia/include', '-I/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/tmpa4r_oai9', '-I/home/yichenli/scaling/envs/metabbo-runtime-20261128-py11/native/include/python3.11']' returned non-zero exit status 1.

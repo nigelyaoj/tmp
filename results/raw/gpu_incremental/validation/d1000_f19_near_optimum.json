@@ -1,0 +1,11 @@
+{
+  "dimension": 1000,
+  "function": 19,
+  "mode": "near_optimum",
+  "points": 2000,
+  "native_max_error_over_tolerance": 0.001931825672314475,
+  "full_gpu_max_error_over_tolerance": 0.00289781243820613,
+  "identical_points_exact": true,
+  "native_order_exact": true,
+  "passed": true
+}

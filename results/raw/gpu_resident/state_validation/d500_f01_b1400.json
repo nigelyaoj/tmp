@@ -1,0 +1,9 @@
+{
+  "dimension": 500,
+  "function": 1,
+  "budget": 1400,
+  "repeats": 20,
+  "exact": true,
+  "points_sha256": "d2d8eb18a9d50d76c00057bea33ff61b9923279f3caaeefc4e699b80ae4b061f",
+  "fitness_sha256": "ec9f40ef33f6fe0edb8c79e7a4429252ec5cd69d6df55e2dded8eb9789d77d2f"
+}

@@ -1,0 +1,16 @@
+{
+  "complete": false,
+  "completed_functions": 23,
+  "completed_repeats": 460,
+  "missing_functions": [
+    15
+  ],
+  "search_evaluations": 460000000,
+  "expected_search_evaluations": 480000000,
+  "dimension": 10000,
+  "instance": 1,
+  "original_attempt_wall_seconds": 13607.825881460682,
+  "original_attempt_completed_functions": 22,
+  "single_uninterrupted_24_function_wall_seconds": null,
+  "timing_note": "Results combine the original 8-GPU attempt and F1/F15 retries. The original wall time is not a complete 24-function measurement."
+}

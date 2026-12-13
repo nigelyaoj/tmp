@@ -1,0 +1,12 @@
+{"event": "loaded", "seconds": 498.92001610808074, "gpu": "NVIDIA RTX A6000", "amp": "bf16"}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/source/gpu_incremental/run.py", line 109, in <module>
+    main()
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/source/gpu_incremental/run.py", line 61, in main
+    objective = build_objective(args.assets,args.function,args.dimension,device)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d5000_8gpu_20261211/source/gpu_incremental/objective.py", line 130, in build_objective
+    raise ValueError(f"F{function} D{dimension} GPU qualification failed: {qualification}")
+ValueError: F15 D5000 GPU qualification failed: {'reference_backend': 'bbob_qualified_fp64_cuda', 'points': 100, 'max_error': 9.313225746154785e-09, 'max_error_over_tolerance': 3.5470293368107844, 'absolute_tolerance': 1e-10, 'relative_regret_tolerance': 1e-10}

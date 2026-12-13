@@ -1,0 +1,42 @@
+{"event": "started", "function": 24, "gpu": 0, "pid": 3734197, "utc": "2026-12-11T02:04:39.823109+00:00"}
+{"event": "started", "function": 12, "gpu": 1, "pid": 3734199, "utc": "2026-12-11T02:04:40.000975+00:00"}
+{"event": "started", "function": 15, "gpu": 2, "pid": 3734200, "utc": "2026-12-11T02:04:40.240202+00:00"}
+{"event": "started", "function": 16, "gpu": 3, "pid": 3734201, "utc": "2026-12-11T02:04:40.594940+00:00"}
+{"event": "started", "function": 17, "gpu": 4, "pid": 3734203, "utc": "2026-12-11T02:04:40.969873+00:00"}
+{"event": "started", "function": 18, "gpu": 5, "pid": 3734204, "utc": "2026-12-11T02:04:41.372401+00:00"}
+{"event": "started", "function": 7, "gpu": 6, "pid": 3734205, "utc": "2026-12-11T02:04:41.734638+00:00"}
+{"event": "started", "function": 21, "gpu": 7, "pid": 3734206, "utc": "2026-12-11T02:04:42.411859+00:00"}
+{"event": "finished", "function": 24, "gpu": 0, "exit_code": 1, "status": "failed", "worker_wall_seconds": 1075.5868184007704, "started_utc": "2026-12-11T02:04:39.823109+00:00", "finished_utc": "2026-12-11T02:22:35.409931+00:00", "error": null}
+{"event": "finished", "function": 15, "gpu": 2, "exit_code": 1, "status": "failed", "worker_wall_seconds": 1075.4897632822394, "started_utc": "2026-12-11T02:04:40.240202+00:00", "finished_utc": "2026-12-11T02:22:35.729966+00:00", "error": null}
+{"event": "started", "function": 23, "gpu": 0, "pid": 3737086, "utc": "2026-12-11T02:22:37.622747+00:00"}
+{"event": "started", "function": 22, "gpu": 2, "pid": 3737088, "utc": "2026-12-11T02:22:40.893127+00:00"}
+{"event": "finished", "function": 17, "gpu": 4, "exit_code": 0, "status": "completed", "worker_wall_seconds": 2744.59211339429, "started_utc": "2026-12-11T02:04:40.969873+00:00", "finished_utc": "2026-12-11T02:50:25.561985+00:00", "error": null}
+{"event": "finished", "function": 18, "gpu": 5, "exit_code": 0, "status": "completed", "worker_wall_seconds": 2755.335648879409, "started_utc": "2026-12-11T02:04:41.372401+00:00", "finished_utc": "2026-12-11T02:50:36.708050+00:00", "error": null}
+{"event": "started", "function": 19, "gpu": 4, "pid": 3739527, "utc": "2026-12-11T02:50:58.033067+00:00"}
+{"event": "started", "function": 9, "gpu": 5, "pid": 3739535, "utc": "2026-12-11T02:51:00.778936+00:00"}
+{"event": "finished", "function": 21, "gpu": 7, "exit_code": 0, "status": "completed", "worker_wall_seconds": 2846.5741678513587, "started_utc": "2026-12-11T02:04:42.411859+00:00", "finished_utc": "2026-12-11T02:52:08.986026+00:00", "error": null}
+{"event": "started", "function": 6, "gpu": 7, "pid": 3739659, "utc": "2026-12-11T02:52:11.107655+00:00"}
+{"event": "finished", "function": 12, "gpu": 1, "exit_code": 0, "status": "completed", "worker_wall_seconds": 3061.6636376827955, "started_utc": "2026-12-11T02:04:40.000975+00:00", "finished_utc": "2026-12-11T02:55:41.664612+00:00", "error": null}
+{"event": "started", "function": 13, "gpu": 1, "pid": 3739903, "utc": "2026-12-11T02:55:42.809374+00:00"}
+{"event": "finished", "function": 7, "gpu": 6, "exit_code": 0, "status": "completed", "worker_wall_seconds": 3073.6488377470523, "started_utc": "2026-12-11T02:04:41.734638+00:00", "finished_utc": "2026-12-11T02:55:55.383471+00:00", "error": null}
+{"event": "started", "function": 10, "gpu": 6, "pid": 3739938, "utc": "2026-12-11T02:55:56.405249+00:00"}
+{"event": "finished", "function": 16, "gpu": 3, "exit_code": 0, "status": "completed", "worker_wall_seconds": 3077.9223440419883, "started_utc": "2026-12-11T02:04:40.594940+00:00", "finished_utc": "2026-12-11T02:55:58.517285+00:00", "error": null}
+{"event": "started", "function": 11, "gpu": 3, "pid": 3740009, "utc": "2026-12-11T02:55:59.556594+00:00"}
+{"event": "finished", "function": 22, "gpu": 2, "exit_code": 0, "status": "completed", "worker_wall_seconds": 2051.264178212732, "started_utc": "2026-12-11T02:22:40.893127+00:00", "finished_utc": "2026-12-11T02:56:52.157306+00:00", "error": null}
+{"event": "started", "function": 14, "gpu": 2, "pid": 3740493, "utc": "2026-12-11T02:56:54.730139+00:00"}
+{"event": "finished", "function": 19, "gpu": 4, "exit_code": 1, "status": "failed", "worker_wall_seconds": 435.0132494457066, "started_utc": "2026-12-11T02:50:58.033067+00:00", "finished_utc": "2026-12-11T02:58:13.046319+00:00", "error": null}
+{"event": "started", "function": 20, "gpu": 4, "pid": 3740986, "utc": "2026-12-11T02:58:15.690389+00:00"}
+{"event": "finished", "function": 14, "gpu": 2, "exit_code": 1, "status": "failed", "worker_wall_seconds": 158.8326010722667, "started_utc": "2026-12-11T02:56:54.730139+00:00", "finished_utc": "2026-12-11T02:59:33.562743+00:00", "error": null}
+{"event": "started", "function": 3, "gpu": 2, "pid": 3741991, "utc": "2026-12-11T02:59:34.723691+00:00"}
+{"event": "finished", "function": 6, "gpu": 7, "exit_code": 1, "status": "failed", "worker_wall_seconds": 443.63356115296483, "started_utc": "2026-12-11T02:52:11.107655+00:00", "finished_utc": "2026-12-11T02:59:34.741218+00:00", "error": null}
+{"event": "started", "function": 4, "gpu": 7, "pid": 3741994, "utc": "2026-12-11T02:59:35.755205+00:00"}
+{"event": "finished", "function": 3, "gpu": 2, "exit_code": 1, "status": "failed", "worker_wall_seconds": 18.84775805287063, "started_utc": "2026-12-11T02:59:34.723691+00:00", "finished_utc": "2026-12-11T02:59:53.571451+00:00", "error": null}
+{"event": "finished", "function": 4, "gpu": 7, "exit_code": 1, "status": "failed", "worker_wall_seconds": 18.713936673477292, "started_utc": "2026-12-11T02:59:35.755205+00:00", "finished_utc": "2026-12-11T02:59:54.469143+00:00", "error": null}
+{"event": "started", "function": 8, "gpu": 2, "pid": 3742064, "utc": "2026-12-11T02:59:56.801986+00:00"}
+{"event": "started", "function": 2, "gpu": 7, "pid": 3742065, "utc": "2026-12-11T02:59:57.466146+00:00"}
+{"event": "finished", "function": 9, "gpu": 5, "exit_code": 1, "status": "failed", "worker_wall_seconds": 588.60642949678, "started_utc": "2026-12-11T02:51:00.778936+00:00", "finished_utc": "2026-12-11T03:00:49.385366+00:00", "error": null}
+{"event": "started", "function": 5, "gpu": 5, "pid": 3742194, "utc": "2026-12-11T03:00:51.667481+00:00"}
+{"event": "finished", "function": 11, "gpu": 3, "exit_code": 1, "status": "failed", "worker_wall_seconds": 307.88380292244256, "started_utc": "2026-12-11T02:55:59.556594+00:00", "finished_utc": "2026-12-11T03:01:07.440397+00:00", "error": null}
+{"event": "started", "function": 1, "gpu": 3, "pid": 3746185, "utc": "2026-12-11T03:01:08.497672+00:00"}
+{"event": "finished", "function": 23, "gpu": 0, "exit_code": 0, "status": "completed", "worker_wall_seconds": 2312.0380274131894, "started_utc": "2026-12-11T02:22:37.622747+00:00", "finished_utc": "2026-12-11T03:01:09.660778+00:00", "error": null}
+{"event": "finished", "function": 13, "gpu": 1, "exit_code": 1, "status": "failed", "worker_wall_seconds": 329.94121439009905, "started_utc": "2026-12-11T02:55:42.809374+00:00", "finished_utc": "2026-12-11T03:01:12.750594+00:00", "error": null}

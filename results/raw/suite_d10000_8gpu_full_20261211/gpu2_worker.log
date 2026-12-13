@@ -1,0 +1,228 @@
+{"event": "loaded", "worker": "gpu2", "load_seconds": 5.028551360592246, "gpu": "NVIDIA RTX A6000", "amp": "bf16", "functions": [15, 19, 3]}
+{"function": 15, "event": "rotation_gaussian", "dimension": 10000, "seed": 1010015, "seconds": 4.0820754654705524}
+Traceback (most recent call last):
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/run.py", line 144, in main
+    result = run_problem(args, function, model, config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/run.py", line 55, in run_problem
+    objective = build_objective(function, args.dimension, device, args.out / "native_build", progress)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/objective.py", line 34, in build_objective
+    scorer = build_score(function, dimension, 1, device, optimum=fopt, xopt=xopt,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/bbob_formulas.py", line 120, in build_score
+    first = load_rotation(d, seed + 1000000)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/objective.py", line 22, in rotation
+    rotations[seed] = factory(d, seed)
+                      ^^^^^^^^^^^^^^^^
+  File "/home/yichenli/scaling/code/metabbo_experiments_20261126/experiments/ofm_highdim_acceleration_20261210/results/suite_d10000_8gpu_full_20261211/source/gpu_large/instances.py", line 72, in __call__
+    raise FloatingPointError(f"BBOB rotation is not orthogonal: {orthogonality_error}")
+FloatingPointError: BBOB rotation is not orthogonal: 1.424414253214934e-09
+
+{"function": 19, "event": "rotation_gaussian", "dimension": 10000, "seed": 10019, "seconds": 4.065108362585306}
+{"function": 19, "event": "rotation_ready", "dimension": 10000, "seed": 10019, "seconds": 55.89680137112737, "gaussian_seconds": 4.065108362585306, "orthogonality_probe_max_error": 4.7578607720311084e-11}
+{"function": 19, "event": "prepared", "initialization_seconds": 56.271215971559286, "qualification_seconds": 0.9579931683838367, "random_plan_seconds": 18.057848954573274, "allocated_gib": 10.333945274353027}
+{"function": 19, "event": "search", "visits": 50, "total_visits": 5000, "elapsed_seconds": 7.932860279455781}
+{"function": 19, "event": "search", "visits": 100, "total_visits": 5000, "elapsed_seconds": 14.46609946154058}
+{"function": 19, "event": "search", "visits": 150, "total_visits": 5000, "elapsed_seconds": 21.645933693274856}
+{"function": 19, "event": "search", "visits": 200, "total_visits": 5000, "elapsed_seconds": 31.25763646326959}
+{"function": 19, "event": "search", "visits": 250, "total_visits": 5000, "elapsed_seconds": 38.004152001813054}
+{"function": 19, "event": "search", "visits": 300, "total_visits": 5000, "elapsed_seconds": 52.32217205502093}
+{"function": 19, "event": "search", "visits": 350, "total_visits": 5000, "elapsed_seconds": 66.65522238239646}
+{"function": 19, "event": "search", "visits": 400, "total_visits": 5000, "elapsed_seconds": 81.34254232980311}
+{"function": 19, "event": "search", "visits": 450, "total_visits": 5000, "elapsed_seconds": 95.5413606800139}
+{"function": 19, "event": "search", "visits": 500, "total_visits": 5000, "elapsed_seconds": 109.71492809802294}
+{"function": 19, "event": "search", "visits": 550, "total_visits": 5000, "elapsed_seconds": 124.48899600841105}
+{"function": 19, "event": "search", "visits": 600, "total_visits": 5000, "elapsed_seconds": 134.8716822899878}
+{"function": 19, "event": "search", "visits": 650, "total_visits": 5000, "elapsed_seconds": 141.47263564169407}
+{"function": 19, "event": "search", "visits": 700, "total_visits": 5000, "elapsed_seconds": 148.0224164277315}
+{"function": 19, "event": "search", "visits": 750, "total_visits": 5000, "elapsed_seconds": 154.49329932779074}
+{"function": 19, "event": "search", "visits": 800, "total_visits": 5000, "elapsed_seconds": 161.08323813416064}
+{"function": 19, "event": "search", "visits": 850, "total_visits": 5000, "elapsed_seconds": 167.68504475802183}
+{"function": 19, "event": "search", "visits": 900, "total_visits": 5000, "elapsed_seconds": 174.21745853871107}
+{"function": 19, "event": "search", "visits": 950, "total_visits": 5000, "elapsed_seconds": 180.7419772706926}
+{"function": 19, "event": "search", "visits": 1000, "total_visits": 5000, "elapsed_seconds": 187.36535197496414}
+{"function": 19, "event": "search", "visits": 1050, "total_visits": 5000, "elapsed_seconds": 195.40222283825278}
+{"function": 19, "event": "search", "visits": 1100, "total_visits": 5000, "elapsed_seconds": 202.38195814192295}
+{"function": 19, "event": "search", "visits": 1150, "total_visits": 5000, "elapsed_seconds": 208.99322988465428}
+{"function": 19, "event": "search", "visits": 1200, "total_visits": 5000, "elapsed_seconds": 215.73074943199754}
+{"function": 19, "event": "search", "visits": 1250, "total_visits": 5000, "elapsed_seconds": 222.584027800709}
+{"function": 19, "event": "search", "visits": 1300, "total_visits": 5000, "elapsed_seconds": 230.22996612638235}
+{"function": 19, "event": "search", "visits": 1350, "total_visits": 5000, "elapsed_seconds": 236.978489337489}
+{"function": 19, "event": "search", "visits": 1400, "total_visits": 5000, "elapsed_seconds": 243.57700017280877}
+{"function": 19, "event": "search", "visits": 1450, "total_visits": 5000, "elapsed_seconds": 250.18378730118275}
+{"function": 19, "event": "search", "visits": 1500, "total_visits": 5000, "elapsed_seconds": 256.8280461039394}
+{"function": 19, "event": "search", "visits": 1550, "total_visits": 5000, "elapsed_seconds": 263.40400175750256}
+{"function": 19, "event": "search", "visits": 1600, "total_visits": 5000, "elapsed_seconds": 270.01930834166706}
+{"function": 19, "event": "search", "visits": 1650, "total_visits": 5000, "elapsed_seconds": 276.52717124298215}
+{"function": 19, "event": "search", "visits": 1700, "total_visits": 5000, "elapsed_seconds": 283.2964680939913}
+{"function": 19, "event": "search", "visits": 1750, "total_visits": 5000, "elapsed_seconds": 289.96067433804274}
+{"function": 19, "event": "search", "visits": 1800, "total_visits": 5000, "elapsed_seconds": 296.6445131264627}
+{"function": 19, "event": "search", "visits": 1850, "total_visits": 5000, "elapsed_seconds": 303.32684182561934}
+{"function": 19, "event": "search", "visits": 1900, "total_visits": 5000, "elapsed_seconds": 309.94998393394053}
+{"function": 19, "event": "search", "visits": 1950, "total_visits": 5000, "elapsed_seconds": 316.55604611337185}
+{"function": 19, "event": "search", "visits": 2000, "total_visits": 5000, "elapsed_seconds": 323.14392630942166}
+{"function": 19, "event": "search", "visits": 2050, "total_visits": 5000, "elapsed_seconds": 329.7557143494487}
+{"function": 19, "event": "search", "visits": 2100, "total_visits": 5000, "elapsed_seconds": 337.07342292554677}
+{"function": 19, "event": "search", "visits": 2150, "total_visits": 5000, "elapsed_seconds": 344.01494377851486}
+{"function": 19, "event": "search", "visits": 2200, "total_visits": 5000, "elapsed_seconds": 350.6723187658936}
+{"function": 19, "event": "search", "visits": 2250, "total_visits": 5000, "elapsed_seconds": 357.28563450463116}
+{"function": 19, "event": "search", "visits": 2300, "total_visits": 5000, "elapsed_seconds": 363.8716744873673}
+{"function": 19, "event": "search", "visits": 2350, "total_visits": 5000, "elapsed_seconds": 370.8009299263358}
+{"function": 19, "event": "search", "visits": 2400, "total_visits": 5000, "elapsed_seconds": 378.70615197718143}
+{"function": 19, "event": "search", "visits": 2450, "total_visits": 5000, "elapsed_seconds": 385.894178757444}
+{"function": 19, "event": "search", "visits": 2500, "total_visits": 5000, "elapsed_seconds": 394.02454027161}
+{"function": 19, "event": "search", "visits": 2550, "total_visits": 5000, "elapsed_seconds": 400.6191779244691}
+{"function": 19, "event": "search", "visits": 2600, "total_visits": 5000, "elapsed_seconds": 407.2772702295333}
+{"function": 19, "event": "search", "visits": 2650, "total_visits": 5000, "elapsed_seconds": 414.0338625945151}
+{"function": 19, "event": "search", "visits": 2700, "total_visits": 5000, "elapsed_seconds": 420.7695382479578}
+{"function": 19, "event": "search", "visits": 2750, "total_visits": 5000, "elapsed_seconds": 427.4651900213212}
+{"function": 19, "event": "search", "visits": 2800, "total_visits": 5000, "elapsed_seconds": 434.14371979795396}
+{"function": 19, "event": "search", "visits": 2850, "total_visits": 5000, "elapsed_seconds": 440.80659364536405}
+{"function": 19, "event": "search", "visits": 2900, "total_visits": 5000, "elapsed_seconds": 447.5755782146007}
+{"function": 19, "event": "search", "visits": 2950, "total_visits": 5000, "elapsed_seconds": 454.23602208681405}
+{"function": 19, "event": "search", "visits": 3000, "total_visits": 5000, "elapsed_seconds": 460.9068998415023}
+{"function": 19, "event": "search", "visits": 3050, "total_visits": 5000, "elapsed_seconds": 467.53870877437294}
+{"function": 19, "event": "search", "visits": 3100, "total_visits": 5000, "elapsed_seconds": 474.2136478237808}
+{"function": 19, "event": "search", "visits": 3150, "total_visits": 5000, "elapsed_seconds": 480.8364384099841}
+{"function": 19, "event": "search", "visits": 3200, "total_visits": 5000, "elapsed_seconds": 487.46488813497126}
+{"function": 19, "event": "search", "visits": 3250, "total_visits": 5000, "elapsed_seconds": 494.02928704954684}
+{"function": 19, "event": "search", "visits": 3300, "total_visits": 5000, "elapsed_seconds": 500.698153745383}
+{"function": 19, "event": "search", "visits": 3350, "total_visits": 5000, "elapsed_seconds": 507.26581728830934}
+{"function": 19, "event": "search", "visits": 3400, "total_visits": 5000, "elapsed_seconds": 514.2427765652537}
+{"function": 19, "event": "search", "visits": 3450, "total_visits": 5000, "elapsed_seconds": 522.6868055872619}
+{"function": 19, "event": "search", "visits": 3500, "total_visits": 5000, "elapsed_seconds": 529.7940082047135}
+{"function": 19, "event": "search", "visits": 3550, "total_visits": 5000, "elapsed_seconds": 536.372717179358}
+{"function": 19, "event": "search", "visits": 3600, "total_visits": 5000, "elapsed_seconds": 542.9273262694478}
+{"function": 19, "event": "search", "visits": 3650, "total_visits": 5000, "elapsed_seconds": 549.9964089747518}
+{"function": 19, "event": "search", "visits": 3700, "total_visits": 5000, "elapsed_seconds": 558.2373545374721}
+{"function": 19, "event": "search", "visits": 3750, "total_visits": 5000, "elapsed_seconds": 564.8650442622602}
+{"function": 19, "event": "search", "visits": 3800, "total_visits": 5000, "elapsed_seconds": 571.5733026582748}
+{"function": 19, "event": "search", "visits": 3850, "total_visits": 5000, "elapsed_seconds": 578.1768360957503}
+{"function": 19, "event": "search", "visits": 3900, "total_visits": 5000, "elapsed_seconds": 584.730958012864}
+{"function": 19, "event": "search", "visits": 3950, "total_visits": 5000, "elapsed_seconds": 591.2928133681417}
+{"function": 19, "event": "search", "visits": 4000, "total_visits": 5000, "elapsed_seconds": 597.8272122647613}
+{"function": 19, "event": "search", "visits": 4050, "total_visits": 5000, "elapsed_seconds": 604.4243130814284}
+{"function": 19, "event": "search", "visits": 4100, "total_visits": 5000, "elapsed_seconds": 611.008482022211}
+{"function": 19, "event": "search", "visits": 4150, "total_visits": 5000, "elapsed_seconds": 617.5855555627495}
+{"function": 19, "event": "search", "visits": 4200, "total_visits": 5000, "elapsed_seconds": 624.1631501577795}
+{"function": 19, "event": "search", "visits": 4250, "total_visits": 5000, "elapsed_seconds": 630.7079883497208}
+{"function": 19, "event": "search", "visits": 4300, "total_visits": 5000, "elapsed_seconds": 637.1764637455344}
+{"function": 19, "event": "search", "visits": 4350, "total_visits": 5000, "elapsed_seconds": 643.6995535567403}
+{"function": 19, "event": "search", "visits": 4400, "total_visits": 5000, "elapsed_seconds": 650.1949879303575}
+{"function": 19, "event": "search", "visits": 4450, "total_visits": 5000, "elapsed_seconds": 656.693103486672}
+{"function": 19, "event": "search", "visits": 4500, "total_visits": 5000, "elapsed_seconds": 663.1015323586762}
+{"function": 19, "event": "search", "visits": 4550, "total_visits": 5000, "elapsed_seconds": 669.5412203259766}
+{"function": 19, "event": "search", "visits": 4600, "total_visits": 5000, "elapsed_seconds": 676.0597613435239}
+{"function": 19, "event": "search", "visits": 4650, "total_visits": 5000, "elapsed_seconds": 682.5216714534909}
+{"function": 19, "event": "search", "visits": 4700, "total_visits": 5000, "elapsed_seconds": 689.300875486806}
+{"function": 19, "event": "search", "visits": 4750, "total_visits": 5000, "elapsed_seconds": 696.5364908948541}
+{"function": 19, "event": "search", "visits": 4800, "total_visits": 5000, "elapsed_seconds": 702.966001747176}
+{"function": 19, "event": "search", "visits": 4850, "total_visits": 5000, "elapsed_seconds": 709.4798600338399}
+{"function": 19, "event": "search", "visits": 4900, "total_visits": 5000, "elapsed_seconds": 716.0035509746522}
+{"function": 19, "event": "search", "visits": 4950, "total_visits": 5000, "elapsed_seconds": 722.7397397235036}
+{"function": 19, "event": "search", "visits": 5000, "total_visits": 5000, "elapsed_seconds": 729.9002981763333}
+{"function": 19, "event": "completed", "dimension": 10000, "repeats": 20, "instance": 1, "budget_per_repeat": 1000000, "physical_search_evaluations": 20000000, "initialization_seconds": 56.271215971559286, "qualification_seconds": 0.9579931683838367, "random_plan_seconds": 18.057848954573274, "search_seconds": 729.9157858192921, "setup_plus_search_seconds": 804.2448507454246, "problem_wall_seconds": 805.3344583921134, "stage_seconds": {"objective": 225.530193567276, "rotation_setup": 50.405637308120724, "proposal": 449.4550160140991}, "peak_allocated_gib": 12.691162586212158, "peak_reserved_gib": 12.94140625, "final_check_max_error_over_tolerance": 0.0005130110098274478, "qualification": {"backend": "bbob2009_full_dense_mgs_fp64_cuda", "rotation": "full Gaussian; coordinate-ordered FP64 modified Gram-Schmidt", "archived_bitwise_compatibility": false, "context_rotation": {"points": 2000, "max_error_over_tolerance": 0.0385954403970388, "identical_points_exact": true, "ranks_equal": true, "finite": true}}, "mean_regret": 17.375805848008746}
+{"function": 3, "event": "prepared", "initialization_seconds": 0.009038640186190605, "qualification_seconds": 0.14197861962020397, "random_plan_seconds": 21.032809358090162, "allocated_gib": 9.588737487792969}
+{"function": 3, "event": "search", "visits": 50, "total_visits": 5000, "elapsed_seconds": 8.425560152158141}
+{"function": 3, "event": "search", "visits": 100, "total_visits": 5000, "elapsed_seconds": 16.826347805559635}
+{"function": 3, "event": "search", "visits": 150, "total_visits": 5000, "elapsed_seconds": 25.284429863095284}
+{"function": 3, "event": "search", "visits": 200, "total_visits": 5000, "elapsed_seconds": 33.92629812657833}
+{"function": 3, "event": "search", "visits": 250, "total_visits": 5000, "elapsed_seconds": 42.35451492667198}
+{"function": 3, "event": "search", "visits": 300, "total_visits": 5000, "elapsed_seconds": 50.78093082457781}
+{"function": 3, "event": "search", "visits": 350, "total_visits": 5000, "elapsed_seconds": 59.188654182478786}
+{"function": 3, "event": "search", "visits": 400, "total_visits": 5000, "elapsed_seconds": 67.60874690674245}
+{"function": 3, "event": "search", "visits": 450, "total_visits": 5000, "elapsed_seconds": 76.01765774190426}
+{"function": 3, "event": "search", "visits": 500, "total_visits": 5000, "elapsed_seconds": 84.42555050179362}
+{"function": 3, "event": "search", "visits": 550, "total_visits": 5000, "elapsed_seconds": 92.82288276962936}
+{"function": 3, "event": "search", "visits": 600, "total_visits": 5000, "elapsed_seconds": 101.4321624469012}
+{"function": 3, "event": "search", "visits": 650, "total_visits": 5000, "elapsed_seconds": 110.30874823406339}
+{"function": 3, "event": "search", "visits": 700, "total_visits": 5000, "elapsed_seconds": 119.58734404668212}
+{"function": 3, "event": "search", "visits": 750, "total_visits": 5000, "elapsed_seconds": 128.50665556639433}
+{"function": 3, "event": "search", "visits": 800, "total_visits": 5000, "elapsed_seconds": 137.63434823416173}
+{"function": 3, "event": "search", "visits": 850, "total_visits": 5000, "elapsed_seconds": 146.09497347846627}
+{"function": 3, "event": "search", "visits": 900, "total_visits": 5000, "elapsed_seconds": 154.48445870541036}
+{"function": 3, "event": "search", "visits": 950, "total_visits": 5000, "elapsed_seconds": 162.98232349194586}
+{"function": 3, "event": "search", "visits": 1000, "total_visits": 5000, "elapsed_seconds": 171.627476060763}
+{"function": 3, "event": "search", "visits": 1050, "total_visits": 5000, "elapsed_seconds": 180.1302756201476}
+{"function": 3, "event": "search", "visits": 1100, "total_visits": 5000, "elapsed_seconds": 188.56335112825036}
+{"function": 3, "event": "search", "visits": 1150, "total_visits": 5000, "elapsed_seconds": 197.0258843395859}
+{"function": 3, "event": "search", "visits": 1200, "total_visits": 5000, "elapsed_seconds": 205.4915620572865}
+{"function": 3, "event": "search", "visits": 1250, "total_visits": 5000, "elapsed_seconds": 213.9960722513497}
+{"function": 3, "event": "search", "visits": 1300, "total_visits": 5000, "elapsed_seconds": 222.48998258262873}
+{"function": 3, "event": "search", "visits": 1350, "total_visits": 5000, "elapsed_seconds": 230.92961150966585}
+{"function": 3, "event": "search", "visits": 1400, "total_visits": 5000, "elapsed_seconds": 239.3870896100998}
+{"function": 3, "event": "search", "visits": 1450, "total_visits": 5000, "elapsed_seconds": 247.87976340204477}
+{"function": 3, "event": "search", "visits": 1500, "total_visits": 5000, "elapsed_seconds": 256.4225143212825}
+{"function": 3, "event": "search", "visits": 1550, "total_visits": 5000, "elapsed_seconds": 264.88921075873077}
+{"function": 3, "event": "search", "visits": 1600, "total_visits": 5000, "elapsed_seconds": 273.4040636178106}
+{"function": 3, "event": "search", "visits": 1650, "total_visits": 5000, "elapsed_seconds": 281.80600390955806}
+{"function": 3, "event": "search", "visits": 1700, "total_visits": 5000, "elapsed_seconds": 290.4751783814281}
+{"function": 3, "event": "search", "visits": 1750, "total_visits": 5000, "elapsed_seconds": 299.72069414518774}
+{"function": 3, "event": "search", "visits": 1800, "total_visits": 5000, "elapsed_seconds": 308.2888642922044}
+{"function": 3, "event": "search", "visits": 1850, "total_visits": 5000, "elapsed_seconds": 316.7782123014331}
+{"function": 3, "event": "search", "visits": 1900, "total_visits": 5000, "elapsed_seconds": 325.3535526357591}
+{"function": 3, "event": "search", "visits": 1950, "total_visits": 5000, "elapsed_seconds": 334.8508023675531}
+{"function": 3, "event": "search", "visits": 2000, "total_visits": 5000, "elapsed_seconds": 345.33503043837845}
+{"function": 3, "event": "search", "visits": 2050, "total_visits": 5000, "elapsed_seconds": 354.6425523646176}
+{"function": 3, "event": "search", "visits": 2100, "total_visits": 5000, "elapsed_seconds": 363.32395105436444}
+{"function": 3, "event": "search", "visits": 2150, "total_visits": 5000, "elapsed_seconds": 372.07078457437456}
+{"function": 3, "event": "search", "visits": 2200, "total_visits": 5000, "elapsed_seconds": 380.69596633315086}
+{"function": 3, "event": "search", "visits": 2250, "total_visits": 5000, "elapsed_seconds": 389.2518572565168}
+{"function": 3, "event": "search", "visits": 2300, "total_visits": 5000, "elapsed_seconds": 397.82521204277873}
+{"function": 3, "event": "search", "visits": 2350, "total_visits": 5000, "elapsed_seconds": 406.35631411522627}
+{"function": 3, "event": "search", "visits": 2400, "total_visits": 5000, "elapsed_seconds": 414.894817026332}
+{"function": 3, "event": "search", "visits": 2450, "total_visits": 5000, "elapsed_seconds": 423.5733517371118}
+{"function": 3, "event": "search", "visits": 2500, "total_visits": 5000, "elapsed_seconds": 432.14187125861645}
+{"function": 3, "event": "search", "visits": 2550, "total_visits": 5000, "elapsed_seconds": 441.8332515023649}
+{"function": 3, "event": "search", "visits": 2600, "total_visits": 5000, "elapsed_seconds": 450.5243320055306}
+{"function": 3, "event": "search", "visits": 2650, "total_visits": 5000, "elapsed_seconds": 458.98043127171695}
+{"function": 3, "event": "search", "visits": 2700, "total_visits": 5000, "elapsed_seconds": 467.4587729610503}
+{"function": 3, "event": "search", "visits": 2750, "total_visits": 5000, "elapsed_seconds": 475.9466303177178}
+{"function": 3, "event": "search", "visits": 2800, "total_visits": 5000, "elapsed_seconds": 484.39977549761534}
+{"function": 3, "event": "search", "visits": 2850, "total_visits": 5000, "elapsed_seconds": 492.80560867115855}
+{"function": 3, "event": "search", "visits": 2900, "total_visits": 5000, "elapsed_seconds": 501.2396819051355}
+{"function": 3, "event": "search", "visits": 2950, "total_visits": 5000, "elapsed_seconds": 509.6208269260824}
+{"function": 3, "event": "search", "visits": 3000, "total_visits": 5000, "elapsed_seconds": 518.0029019936919}
+{"function": 3, "event": "search", "visits": 3050, "total_visits": 5000, "elapsed_seconds": 526.3572207223624}
+{"function": 3, "event": "search", "visits": 3100, "total_visits": 5000, "elapsed_seconds": 534.7859943583608}
+{"function": 3, "event": "search", "visits": 3150, "total_visits": 5000, "elapsed_seconds": 543.1642065495253}
+{"function": 3, "event": "search", "visits": 3200, "total_visits": 5000, "elapsed_seconds": 551.5076955258846}
+{"function": 3, "event": "search", "visits": 3250, "total_visits": 5000, "elapsed_seconds": 559.9439715836197}
+{"function": 3, "event": "search", "visits": 3300, "total_visits": 5000, "elapsed_seconds": 568.3250663224608}
+{"function": 3, "event": "search", "visits": 3350, "total_visits": 5000, "elapsed_seconds": 576.6880597751588}
+{"function": 3, "event": "search", "visits": 3400, "total_visits": 5000, "elapsed_seconds": 585.0054445378482}
+{"function": 3, "event": "search", "visits": 3450, "total_visits": 5000, "elapsed_seconds": 593.342934994027}
+{"function": 3, "event": "search", "visits": 3500, "total_visits": 5000, "elapsed_seconds": 601.8104890026152}
+{"function": 3, "event": "search", "visits": 3550, "total_visits": 5000, "elapsed_seconds": 610.1407253108919}
+{"function": 3, "event": "search", "visits": 3600, "total_visits": 5000, "elapsed_seconds": 618.5068773254752}
+{"function": 3, "event": "search", "visits": 3650, "total_visits": 5000, "elapsed_seconds": 626.9305408988148}
+{"function": 3, "event": "search", "visits": 3700, "total_visits": 5000, "elapsed_seconds": 635.2571730967611}
+{"function": 3, "event": "search", "visits": 3750, "total_visits": 5000, "elapsed_seconds": 644.2405303772539}
+{"function": 3, "event": "search", "visits": 3800, "total_visits": 5000, "elapsed_seconds": 653.2834257334471}
+{"function": 3, "event": "search", "visits": 3850, "total_visits": 5000, "elapsed_seconds": 661.7110577635467}
+{"function": 3, "event": "search", "visits": 3900, "total_visits": 5000, "elapsed_seconds": 670.1426599342376}
+{"function": 3, "event": "search", "visits": 3950, "total_visits": 5000, "elapsed_seconds": 678.5343556627631}
+{"function": 3, "event": "search", "visits": 4000, "total_visits": 5000, "elapsed_seconds": 687.0076355747879}
+{"function": 3, "event": "search", "visits": 4050, "total_visits": 5000, "elapsed_seconds": 696.3995455540717}
+{"function": 3, "event": "search", "visits": 4100, "total_visits": 5000, "elapsed_seconds": 707.7198061496019}
+{"function": 3, "event": "search", "visits": 4150, "total_visits": 5000, "elapsed_seconds": 718.4851768407971}
+{"function": 3, "event": "search", "visits": 4200, "total_visits": 5000, "elapsed_seconds": 728.2475144416094}
+{"function": 3, "event": "search", "visits": 4250, "total_visits": 5000, "elapsed_seconds": 736.7895134333521}
+{"function": 3, "event": "search", "visits": 4300, "total_visits": 5000, "elapsed_seconds": 745.3692883048207}
+{"function": 3, "event": "search", "visits": 4350, "total_visits": 5000, "elapsed_seconds": 753.9098636936396}
+{"function": 3, "event": "search", "visits": 4400, "total_visits": 5000, "elapsed_seconds": 762.4889079257846}
+{"function": 3, "event": "search", "visits": 4450, "total_visits": 5000, "elapsed_seconds": 771.0125395692885}
+{"function": 3, "event": "search", "visits": 4500, "total_visits": 5000, "elapsed_seconds": 779.5069483425468}
+{"function": 3, "event": "search", "visits": 4550, "total_visits": 5000, "elapsed_seconds": 787.9745989404619}
+{"function": 3, "event": "search", "visits": 4600, "total_visits": 5000, "elapsed_seconds": 796.4541027005762}
+{"function": 3, "event": "search", "visits": 4650, "total_visits": 5000, "elapsed_seconds": 804.9523396585137}
+{"function": 3, "event": "search", "visits": 4700, "total_visits": 5000, "elapsed_seconds": 813.3957656770945}
+{"function": 3, "event": "search", "visits": 4750, "total_visits": 5000, "elapsed_seconds": 821.8671908657998}
+{"function": 3, "event": "search", "visits": 4800, "total_visits": 5000, "elapsed_seconds": 830.2496065255255}
+{"function": 3, "event": "search", "visits": 4850, "total_visits": 5000, "elapsed_seconds": 838.7265405915678}
+{"function": 3, "event": "search", "visits": 4900, "total_visits": 5000, "elapsed_seconds": 847.1652831677347}
+{"function": 3, "event": "search", "visits": 4950, "total_visits": 5000, "elapsed_seconds": 855.5859097335488}
+{"function": 3, "event": "search", "visits": 5000, "total_visits": 5000, "elapsed_seconds": 863.87284350954}
+{"function": 3, "event": "completed", "dimension": 10000, "repeats": 20, "instance": 1, "budget_per_repeat": 1000000, "physical_search_evaluations": 20000000, "initialization_seconds": 0.009038640186190605, "qualification_seconds": 0.14197861962020397, "random_plan_seconds": 21.032809358090162, "search_seconds": 863.8781347628683, "setup_plus_search_seconds": 884.9199827611446, "problem_wall_seconds": 885.3071190249175, "stage_seconds": {"objective": 439.36592075347903, "rotation_setup": 0.012589216046384535, "proposal": 420.30348001098633}, "peak_allocated_gib": 11.668591022491455, "peak_reserved_gib": 12.046875, "final_check_max_error_over_tolerance": 0.0, "qualification": {"backend": "bbob2009_full_dense_mgs_fp64_cuda", "rotation": "full Gaussian; coordinate-ordered FP64 modified Gram-Schmidt", "archived_bitwise_compatibility": false, "context_rotation": {"points": 2000, "max_error_over_tolerance": 0.0, "identical_points_exact": true, "ranks_equal": true, "finite": true}}, "mean_regret": 35665.86126562374}

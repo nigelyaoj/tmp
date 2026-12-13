@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+._*
+.DS_Store
+.venv/
+.cache/
+scratch_tmp/
+runs/
+*.lock
+*.tmp

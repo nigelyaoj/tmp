@@ -1,0 +1,7 @@
+[
+  {
+    "package": "torch",
+    "declared_requirement": "nvidia-cudnn-cu12 (==9.1.0.70) ; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+    "actual_version": "9.8.0.87"
+  }
+]

@@ -1,0 +1,3 @@
+stage,suite,function,dimension,instance,problem_id,budget,repeat,seed,FE,best_raw,initial_fe,parent_fe,child_fe,model_calls,cycles,initial_sha256,initial_fitness_sha256,optimum,objective_backend
+highdim,bbob,10,5000,1,bbob_F10_I1,500000,0,1299454614,500000,17270189.238998216,100,250000,249900,2499,50,44e5d738cfb04be8fdd77df7b3c98524f120f4b81349fe8e82d960db5ec52c92,731ee9d409e751877f478c721cf71bf935ecce29d04b073625fa761f0595cd98,-54.94,bbob_qualified_fp64_cuda
+highdim,bbob,10,5000,1,bbob_F10_I1,500000,1,169480317,500000,17649215.828694005,100,250000,249900,2499,50,21c4b8fd780249d9c0b9543ae1b530da6ae1691bbdabcbce11ac8fa7a3bfc1b2,5c7a43423fa20d021827346caa3ba34f2e41702ef8ed04ed58ae7e1951c4ce69,-54.94,bbob_qualified_fp64_cuda

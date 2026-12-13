@@ -1,0 +1,12 @@
+{
+  "dimension": 500,
+  "function": 8,
+  "passed": true,
+  "reference_backend": "bbob_qualified_exact_cpu",
+  "points": 2000,
+  "max_error": 3.337860107421875e-06,
+  "max_error_over_tolerance": 2.1824121747292074e-05,
+  "absolute_tolerance": 1e-10,
+  "relative_regret_tolerance": 1e-10,
+  "seconds": 0.039866140112280846
+}

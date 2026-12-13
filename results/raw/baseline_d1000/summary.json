@@ -1,0 +1,1 @@
+{"load_seconds":3.8599007185548544,"function":10,"dimension":1000,"repeats":20,"lanes":2,"full_budget_rows_exact":false,"timings":{"reference":490.38913579285145},"three_similar_problems_seconds":1471.1674073785543,"note":"Three-problem value is an estimate for similar function cost, excluding model loading."}

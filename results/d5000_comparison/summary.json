@@ -1,0 +1,38 @@
+{
+  "dimension": 5000,
+  "function": 10,
+  "instance": 1,
+  "budget_per_repeat": 500000,
+  "rows": [
+    {
+      "variant": "original",
+      "measured_repeats": 2,
+      "seconds_measured": 825.2465093377978,
+      "seconds_for_20": 8252.465093377978,
+      "extrapolated": true,
+      "speedup": 1.0
+    },
+    {
+      "variant": "gpu_resident_batch20",
+      "measured_repeats": 20,
+      "seconds_measured": 1176.4561265073717,
+      "seconds_for_20": 1176.4561265073717,
+      "extrapolated": false,
+      "speedup": 7.014681557125002
+    },
+    {
+      "variant": "gpu_incremental_batch20",
+      "measured_repeats": 20,
+      "seconds_measured": 267.71401115320623,
+      "seconds_for_20": 267.71401115320623,
+      "extrapolated": false,
+      "speedup": 30.82567497244398
+    }
+  ],
+  "three_similar_problems_estimate_seconds": 803.1420334596187,
+  "timing_scope": "setup + full optimization, excludes model loading and final native diagnostic",
+  "original_vs_batch20_bitwise_claimed": false,
+  "resident_vs_incremental_winners_bitwise_equal": true,
+  "resident_vs_incremental_native_rescores_exact": true,
+  "full_24_function_before_after_available": false
+}

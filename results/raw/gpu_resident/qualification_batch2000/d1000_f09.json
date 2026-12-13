@@ -1,0 +1,12 @@
+{
+  "dimension": 1000,
+  "function": 9,
+  "passed": true,
+  "reference_backend": "bbob_qualified_fp64_cuda",
+  "points": 2000,
+  "max_error": 1.9073486328125e-05,
+  "max_error_over_tolerance": 3.363041873001813e-05,
+  "absolute_tolerance": 1e-10,
+  "relative_regret_tolerance": 1e-10,
+  "seconds": 0.12363910302519798
+}
