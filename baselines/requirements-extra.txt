@@ -1,0 +1,26 @@
+# Add to environment/requirements-bbob.txt using --no-deps. JAX runs on CPU.
+absl-py==2.5.0
+aiofiles==25.1.0
+etils==1.14.0
+flax==0.12.8
+greenlet==3.2.4
+humanize==4.16.0
+jax==0.10.2
+jaxlib==0.10.2
+markdown-it-py==4.2.0
+mdurl==0.1.2
+ml-dtypes==0.6.0
+msgpack==1.2.1
+opt-einsum==3.4.0
+optax==0.2.8
+orbax-checkpoint==0.12.4
+prometheus-client==0.26.0
+protobuf==7.35.1
+psutil==7.0.0
+pygments==2.21.0
+pyyaml==6.0.3
+rich==15.0.0
+simplejson==4.1.1
+tensorstore==0.1.85
+treescope==0.1.10
+uvloop==0.22.1

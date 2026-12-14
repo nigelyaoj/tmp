@@ -1,0 +1,38 @@
+{
+  "pom_md_baseline": {
+    "file": "pom_original.pt",
+    "original": "metadistill/checkpoints/baselines/pom_original.pt",
+    "bytes": 813249,
+    "sha256": "48511ec2454777515f48bbb74fe64d7208d0aa911feff3be8338ae074885f682"
+  },
+  "metadistill_pom": {
+    "file": "pom.pt",
+    "original": "metadistill/checkpoints/metadistill/bbob/pom.pt",
+    "bytes": 1624834,
+    "sha256": "5f28e128b1c981275131eee7225b9e5f848799e4ff3d879ae4b4e6964358ce31"
+  },
+  "lde_md_baseline": {
+    "file": "lde_policy_gradient.pt",
+    "original": "metadistill/checkpoints/baselines/lde_policy_gradient.pt",
+    "bytes": 776688,
+    "sha256": "d5ee32430a5585c356d442316d37df070985a8beb9c700b3575b27493d101340"
+  },
+  "evotf": {
+    "file": "2024_03_SNES_small.pkl",
+    "original": "evosax/algorithms/ckpt/evotf/2024_03_SNES_small.pkl",
+    "bytes": 88235,
+    "sha256": "a802c7d2d312e42eb78f40fc7d8e9b245419f04ba9a2a0aa32f9933b254459ec"
+  },
+  "rlepso": {
+    "file": "RLEPSO.pkl",
+    "original": "metaevobox/model/bbob-10D/difficult/RLEPSO.pkl",
+    "bytes": 254632,
+    "sha256": "1ebf05af80b455b8f0e27617af779a96501f5005d9dddd1e24bf77236582535c"
+  },
+  "gleet": {
+    "file": "GLEET.pkl",
+    "original": "metaevobox/model/bbob-10D/difficult/GLEET.pkl",
+    "bytes": 272411,
+    "sha256": "2ac4921d67b03c1a931b5c10fae57ebf350be8e9f479cb8116730ce00a06adb9"
+  }
+}

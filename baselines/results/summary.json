@@ -1,0 +1,72 @@
+{
+  "instance": 1,
+  "suite": "BBOB",
+  "group_size": 100,
+  "group_budget": 400,
+  "full_budget": false,
+  "suites": {
+    "grid": {
+      "comparisons": 576,
+      "passed": 576,
+      "search_fe": 482112,
+      "scoring": {
+        "cuda_fp64": 552,
+        "ioh_cpu": 24
+      },
+      "maxima": {
+        "max_replay_error_ratio": 0.04819383614950375,
+        "max_trajectory_score_error_ratio": 0.6040821557264554,
+        "endpoint_error_ratio": 0.12401260463793973,
+        "full_rescore_error_ratio": 0.012964435708335019,
+        "max_coordinate_error": 2.754487749001555e-10
+      }
+    },
+    "cycle": {
+      "comparisons": 24,
+      "passed": 24,
+      "search_fe": 106488,
+      "scoring": {
+        "cuda_fp64": 24
+      },
+      "maxima": {
+        "max_replay_error_ratio": 2.9186613209521292e-05,
+        "max_trajectory_score_error_ratio": 2.9186613209521292e-05,
+        "endpoint_error_ratio": 1.728775847547672e-05,
+        "full_rescore_error_ratio": 1.6818811642734263e-06,
+        "max_coordinate_error": 2.0117241206207837e-13
+      }
+    },
+    "twenty": {
+      "comparisons": 240,
+      "passed": 240,
+      "search_fe": 200880,
+      "scoring": {
+        "cuda_fp64": 240
+      },
+      "maxima": {
+        "max_replay_error_ratio": 2.3892184724402815e-05,
+        "max_trajectory_score_error_ratio": 2.3892184724402815e-05,
+        "endpoint_error_ratio": 1.4874347953974886e-05,
+        "full_rescore_error_ratio": 7.542142063654889e-06,
+        "max_coordinate_error": 9.237055564881302e-14
+      }
+    }
+  },
+  "total": {
+    "comparisons": 840,
+    "passed": 840,
+    "search_fe": 789480,
+    "scoring": {
+      "cuda_fp64": 816,
+      "ioh_cpu": 24
+    },
+    "maxima": {
+      "max_replay_error_ratio": 0.04819383614950375,
+      "max_trajectory_score_error_ratio": 0.6040821557264554,
+      "endpoint_error_ratio": 0.12401260463793973,
+      "full_rescore_error_ratio": 0.012964435708335019,
+      "max_coordinate_error": 2.754487749001555e-10
+    }
+  },
+  "initial_failed_under_final_criteria": 24
+}

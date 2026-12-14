@@ -1,0 +1,3 @@
+method,function,dimension,scoring,instance,seed,FE,best_raw,best_fe,optimum,final_regret,full_transform_raw,error_over_tolerance,groups_processed,cycles_started,initial_sha256
+pom,1,500,cuda_fp64,1,1,50000,1222.547002149343,46801,79.48,1143.067002149343,1222.547002149343,0.0,125,25,c5e1ee69d7417ac19b16302486d04ebe488c96022c3a7abc98fba275aab57525
+pom,1,1000,cuda_fp64,1,1,100000,2266.095301125541,83622,79.48,2186.615301125541,2266.095301125541,0.0,250,25,dd07970692b8993a23ae2769e0b6aa1ee9f08a6f186ded19da99b511ef62072b

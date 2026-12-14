@@ -1,0 +1,16 @@
+{
+  "method": "pom",
+  "dimension": 500,
+  "function": 1,
+  "instance": 1,
+  "scoring": "cuda_fp64",
+  "repeats": 1,
+  "budget": 50000,
+  "physical_search_fe": 50000,
+  "full_budget": true,
+  "shared_problem_setup_seconds": 0.5159726068377495,
+  "search_seconds": 1.4825319144874811,
+  "mean_regret": 1143.067002149343,
+  "worst_full_rescore_ratio": 0.0,
+  "peak_torch_allocated_gib": 0.014656543731689453
+}

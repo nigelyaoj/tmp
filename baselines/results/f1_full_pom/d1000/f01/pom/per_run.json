@@ -1,0 +1,20 @@
+[
+  {
+    "method": "pom",
+    "function": 1,
+    "dimension": 1000,
+    "scoring": "cuda_fp64",
+    "instance": 1,
+    "seed": 1,
+    "FE": 100000,
+    "best_raw": 2266.095301125541,
+    "best_fe": 83622,
+    "optimum": 79.48,
+    "final_regret": 2186.615301125541,
+    "full_transform_raw": 2266.095301125541,
+    "error_over_tolerance": 0.0,
+    "groups_processed": 250,
+    "cycles_started": 25,
+    "initial_sha256": "dd07970692b8993a23ae2769e0b6aa1ee9f08a6f186ded19da99b511ef62072b"
+  }
+]

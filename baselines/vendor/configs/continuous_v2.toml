@@ -1,0 +1,37 @@
+[experiment]
+algorithms = [
+  "shade", "gtde150", "gtde400", "jade", "cmaes", "jde", "sahlpso", "sdmspso", "sade",
+  "les_md_baseline", "lde_md_baseline", "lga_md_baseline", "rldas", "rlepso", "rnnopt",
+  "gleet", "rldeafl", "designx", "a2m_continue_v2", "pom_md_baseline", "b2opt", "evotf",
+  "metadistill_les", "metadistill_lde", "metadistill_lga", "metadistill_pom", "abom",
+  "eoh_continue_deepseek", "reevo_continue_deepseek", "meoh_continue_deepseek", "llm_eop_deepseek",
+]
+repeats = "0-19"
+budget = 10000
+budget_overrides = { rnnopt = 100 }
+# Non-binding compatibility value for old runner signatures. Real FE is the
+# authoritative termination rule, including initialization and feature probes.
+default_generations = 10000
+default_population_size = 100
+base_seed = 20260609
+device = "cpu"
+
+[suites.bbob]
+functions = "1-24"
+instances = "1"
+dimensions = [10, 30, 50, 100]
+
+[suites.cec2020]
+functions = "1-10"
+dimensions = [5, 10, 15, 20]
+
+[suites.cec2022]
+functions = "1-12"
+dimensions = [10, 20]
+
+[suites.cec2026]
+functions = "1-29"
+dimensions = [30]
+
+[paths]
+output = "../outputs/continuous_v2"
